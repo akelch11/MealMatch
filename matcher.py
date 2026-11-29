@@ -176,7 +176,7 @@ def execute_match_query(parse_requests, lunch):
         # joining dhalls with slash
         #  dhall = '/'.join(chosen_row[2])  # Dhall(s) chosen for match
         # choose random element from list of combined dining halls
-        dhall = random.choice(list(combined_dhalls))
+        dhall = random.choice(list(chosen_row[2]))
         print('chosen loc: ', dhall)
         best_overlap = chosen_row[3]
 
@@ -212,7 +212,7 @@ def execute_match_query(parse_requests, lunch):
 
         # cache the row numbers being matched
         matched.append(i)
-        matched.append(j)
+        matched.append(chosen_row[0])
 
     close_connection(cur, conn)
 
